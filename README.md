@@ -1,3 +1,7 @@
+# nerdzeu/docker-nginx
+
+This repo is part of the docker environment for nerdz (`nerdzeu/docker`): nginx with the perl
+module, and its configuration (`conf.d`, mounted by nerdzeu/docker).
 
 ## Checks
 
