@@ -1,5 +1,5 @@
 FROM nginx:1.31.10-perl
-MAINTAINER Paolo Galeone <nessuno@nerdz.eu>
+LABEL maintainer="Paolo Galeone <nessuno@nerdz.eu>"
 
 # Create a group with a well-known id to work correctly with volumes
 # and add the correct user to the group.
