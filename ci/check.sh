@@ -24,3 +24,7 @@ for service in php api camo apidoc; do
 done
 docker run --rm "${hosts[@]}" -v "$PWD/conf.d:/etc/nginx/conf.d:ro" "$image" \
     nginx -t -g "load_module /etc/nginx/modules/ngx_http_perl_module.so;"
+
+# Dockerfile best practices, without building (images are built only on release)
+step "Dockerfile: trivy config"
+ci/trivy-config.sh

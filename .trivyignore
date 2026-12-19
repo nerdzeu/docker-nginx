@@ -1,0 +1,5 @@
+# Accepted findings of ci/trivy-config.sh and ci/scan.sh, each with its reason.
+
+# DS-0002, no USER: the nginx master runs as root (ports 80 and 443) and its
+# workers as nginx, as in the official nginx image.
+DS-0002
