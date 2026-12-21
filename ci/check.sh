@@ -19,7 +19,7 @@ image=$(awk 'toupper($1) == "FROM" { print $2; exit }' Dockerfile)
 # docker-compose.yml, mapped to localhost here.
 step "conf.d: nginx -t ($image)"
 hosts=()
-for service in php api camo apidoc; do
+for service in php api media camo apidoc; do
     hosts+=(--add-host "$service:127.0.0.1")
 done
 docker run --rm "${hosts[@]}" -v "$PWD/conf.d:/etc/nginx/conf.d:ro" "$image" \
