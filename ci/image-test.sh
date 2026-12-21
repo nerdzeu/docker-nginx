@@ -12,7 +12,7 @@ step() { printf '\n\033[1;32m==> %s\033[0m\n' "$*"; }
 # (the services of docker-compose.yml) mapped to localhost.
 step "conf.d: nginx -t, and the nerdz group ($image)"
 hosts=()
-for service in php api camo apidoc; do
+for service in php api media camo apidoc; do
     hosts+=(--add-host "$service:127.0.0.1")
 done
 docker run --rm "${hosts[@]}" -v "$PWD/conf.d:/etc/nginx/conf.d:ro" "$image" sh -euc '
